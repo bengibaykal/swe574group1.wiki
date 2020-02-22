@@ -1,1 +1,5 @@
-TBD
+Project team meetings will be listed here with a short summary, the details could be checked inside!
+
+1. [Meeting 1  15.02.2020 Github Setup & Activity Stream & Annotation](https://github.com/bengibaykal/swe574group1/issues/1)
+2. [Meeting 2  17.02.2020 Requirement Elicitation](https://github.com/bengibaykal/swe574group1/issues/2)
+3. [Meeting 3  19.02.2020 Requirement Elicitation](https://github.com/bengibaykal/swe574group1/issues/9)
