@@ -1,5 +1,5 @@
 ## :octocat: Experiencing the City! :bridge_at_night:   
-SWE 574 Project - Group 1 Wiki Page
+SWE 574 Project - Group 1 Wiki Page   
 Know and explore more about our project:
 
 1. Project Description
