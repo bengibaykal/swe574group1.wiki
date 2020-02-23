@@ -18,8 +18,14 @@ pip install django-activity-stream
 
 The documents are available on [library web page](https://django-activity-stream.readthedocs.io/en/latest/installation.html) and [library github repo](https://github.com/justquick/django-activity-stream)
 
-Next Steps:
+**Next Steps:**
+
 1. For each library pros and cons will be studied. 
 2. The most appropriate will be determined. 
 
+**Status Update**
 
+* Django-stream is not open source and free
+* Django-activity stream is free and lots of documentation can be found. It has more implementation examples than django-stream 
+
+**Result: django-activity-stream framework will be used**
