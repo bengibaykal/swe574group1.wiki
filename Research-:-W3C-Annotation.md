@@ -1,5 +1,5 @@
 
-1. Concept
+## 1. Concept
 
 ## Annotation
 Annotations are used to transmit information about a resource or associations between resources. Simple examples include a comment or tag on a single web page or image, a blog post about a news article.
@@ -46,6 +46,6 @@ EXAMPLE 2: External Web Resources
 }
 ```
 
-2. Implementation with Django Rest Framework
+## 2. Implementation with Django Rest Framework
 
 * Annotations Tutorial  [Per-paragraph commenting app](https://piratelearner.com/en/C/course/computer-science/django/annotations-tutorial-doing-it-with-django-rest-framework/22/)
