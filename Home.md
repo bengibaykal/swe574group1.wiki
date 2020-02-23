@@ -7,3 +7,4 @@ SWE 574 Project - Group 1 Wiki Page
 5. Installation
 6. Project Use Cases
 7. Project Team
+
