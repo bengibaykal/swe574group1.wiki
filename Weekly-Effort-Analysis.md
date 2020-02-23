@@ -1,10 +1,10 @@
 ### 1. Week 1 Effort Analysis [#4 Effort Details](https://github.com/bengibaykal/swe574group1/issues/4)  
-07:50 hours [Week 1 Tasks](https://github.com/bengibaykal/swe574group1/issues?utf8=%E2%9C%93&q=in%3Atitle+week+1+)
+07:50 hours [Week 1 Task List](https://github.com/bengibaykal/swe574group1/issues?utf8=%E2%9C%93&q=in%3Atitle+week+1+)
 * Github Setup 
 * Research :  [W3C Activity Stream](https://github.com/bengibaykal/swe574group1/wiki/Research:-Activity-Stream)
 * Research :  [W3C Annotation](https://github.com/bengibaykal/swe574group1/wiki/Research-:-W3C-Annotation)
 ### 2. Week 2 Effort Analysis [Effort Details](https://github.com/bengibaykal/swe574group1/issues/11)   
-... hours [Week 2 Tasks](https://github.com/bengibaykal/swe574group1/issues?utf8=%E2%9C%93&q=in%3Atitle+week+2)   
+... hours [Week 2 Task List](https://github.com/bengibaykal/swe574group1/issues?utf8=%E2%9C%93&q=in%3Atitle+week+2)   
 * Requirement elicitation
 * Further Research on activity stream, annotation, REST Framework, React
 
