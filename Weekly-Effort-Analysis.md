@@ -8,5 +8,5 @@
 * Requirement elicitation
 * Research : [REST Framework](https://github.com/bengibaykal/swe574group1/wiki/Research:-Django-Rest-Framework)
 * Research : [JSON LD](https://github.com/bengibaykal/swe574group1/wiki/Research-:-JSON-LD-vs-JSON-Schema)
-* PoC : REST Framework
+
 
