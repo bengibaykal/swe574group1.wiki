@@ -18,7 +18,7 @@ Also, text to speech may be added.
 14. Community owner group who create the types and assigning roles to the users.
 15. Status can be added on any type of post ( open, in progress, done)
 16. longitute, latitude info you have then you show it on map. openstreetmaps or yandex
-
+17. annotation server will be needed.
 
 
 
