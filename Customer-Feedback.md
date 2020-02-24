@@ -20,6 +20,16 @@ Also, text to speech may be added.
 16. longitute, latitude info you have then you show it on map. openstreetmaps or yandex
 17. annotation server will be needed may be on the same machine but different client include body target link 
 
+Regarding requirements,
+1. Scenario
+2. Mockups 
+should be prepared by next week 02.02.2020.
+
+Should be constructed as user sees.
+User, steps, scenario.
+Specific persona should be taken as an example.
+Steps shouls be like creating the post, adding info, specific actions and annotations.
+The mockup should show it specifically by location, image, video etc. 
 
 
 
