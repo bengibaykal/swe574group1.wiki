@@ -1,20 +1,40 @@
-## Scenarios and Mockups
-**Experience the city**
+# Scenarios and Mockups
+## 1. Experience the city
 
-<img width="600" alt="experienceCity" src="https://user-images.githubusercontent.com/55947787/75581020-ca4fee00-5a79-11ea-9081-75fd4188bef9.png">
+<img width="500" alt="experienceCity" src="https://user-images.githubusercontent.com/55947787/75581020-ca4fee00-5a79-11ea-9081-75fd4188bef9.png">
+
+### User:
+John : user that not registered to the website
+### Scenario:
+John entered to the website first time, he wanted to create a new city and experience the city. For creating or experiencing a city, John should be register and login to the website.
+### Steps:
+1. User open web page and experiencing a city window opened
+1. User decide creating a new city
+1. User click to the “Create New City” button
+1. User redirected to Register/Login Page for signing in firstly
+1. User redirected to experiencing a city window after successful login as John
+1. John click to the “Create New City” button again
+1. John redirected to Creating a new city window
+1. John select an image for city
+1. John enter city name and country name to the fields
+1. John clicks add city button
+1. John redirected to experiencing a city window after successfully city creating process
+1. John selects a city “London”
+1. John redirected to “London” city page that he selected
+
 
 **Create City**
 
-<img width="600" alt="createCity" src="https://user-images.githubusercontent.com/55947787/75581009-c754fd80-5a79-11ea-8a5b-b3e8f6a29709.png">
+<img width="500" alt="createCity" src="https://user-images.githubusercontent.com/55947787/75581009-c754fd80-5a79-11ea-8a5b-b3e8f6a29709.png">
 
 **Create Community**
 
-<img width="600" alt="createCommunity" src="https://user-images.githubusercontent.com/55947787/75581013-c8862a80-5a79-11ea-9ec5-00f2f918b140.png">
+<img width="500" alt="createCommunity" src="https://user-images.githubusercontent.com/55947787/75581013-c8862a80-5a79-11ea-9ec5-00f2f918b140.png">
 
 **Create Generic Post**
 
-<img width="600" alt="createGenericPost" src="https://user-images.githubusercontent.com/55947787/75581016-c91ec100-5a79-11ea-98f2-d7be9a0ecaf3.png">
+<img width="500" alt="createGenericPost" src="https://user-images.githubusercontent.com/55947787/75581016-c91ec100-5a79-11ea-98f2-d7be9a0ecaf3.png">
 
 **Create Post**
 
-<img width="600" alt="createPost" src="https://user-images.githubusercontent.com/55947787/75581018-c9b75780-5a79-11ea-98f8-9b9875c056d5.png">
+<img width="500" alt="createPost" src="https://user-images.githubusercontent.com/55947787/75581018-c9b75780-5a79-11ea-98f8-9b9875c056d5.png">
