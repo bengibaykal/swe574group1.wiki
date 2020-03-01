@@ -29,6 +29,20 @@ John entered to the website first time, he wanted to create a new city and exper
 
 <img width="500" alt="createCommunity" src="https://user-images.githubusercontent.com/55947787/75581013-c8862a80-5a79-11ea-9ec5-00f2f918b140.png">
 
+### User:
+John : user that registered to the website and selected a city
+
+### Scenario:
+1. John wants to create a community related to the pollution
+1. Steps:
+1. John clicks “Create community” button on the main page
+1. John redirected to Creating a new Community page
+1. John fills title field as “Pollution”
+1. John fills description field as “Pollution in ITU campus”
+1. John add tags by selecting from offered ones
+1. John press “Create Community button”
+1. John redirected to the “Pollution” community’s web page
+
 ## Create Generic Post
 
 <img width="500" alt="createGenericPost" src="https://user-images.githubusercontent.com/55947787/75581016-c91ec100-5a79-11ea-98f2-d7be9a0ecaf3.png">
