@@ -25,7 +25,7 @@ John entered to the website first time, he wanted to create a new city and exper
 1. John redirected to “London” city page that he selected
 
 
-## Create Community
+## 2. Create Community
 
 <img width="500" alt="createCommunity" src="https://user-images.githubusercontent.com/55947787/75581013-c8862a80-5a79-11ea-9ec5-00f2f918b140.png">
 
@@ -43,7 +43,7 @@ John : user that registered to the website and selected a city
 1. John press “Create Community button”
 1. John redirected to the “Pollution” community’s web page
 
-## Create Generic Post
+## 3. Create Generic Post
 
 <img width="500" alt="createGenericPost" src="https://user-images.githubusercontent.com/55947787/75581016-c91ec100-5a79-11ea-98f2-d7be9a0ecaf3.png">
 
@@ -57,7 +57,7 @@ John : user that registered to the website, joined to the “Pollution” commun
 1. John clicks create post button
 1. John creates post on Pollution community successfully
 
-## Create Detailed Post
+## 4. Create Detailed Post
 
 <img width="500" alt="createPost" src="https://user-images.githubusercontent.com/55947787/75581018-c9b75780-5a79-11ea-98f8-9b9875c056d5.png">
 
@@ -72,7 +72,7 @@ John: user that registered to the website, joined to the “Pollution” communi
 1. John clicks create post button
 1. John creates post on Pollution community successfully
 
-## Create Post Type
+## 5. Create Post Type
 
 <img width="500" alt="createPost" src="./scenario-images/post-type.png">
 
@@ -87,7 +87,7 @@ John: user that registered to the website, joined to the “Bird Watching” com
 1. John clicks create post type button
 1. John creates post type on Bird watching community successfully
 
-## Check Activity Stream and Reports
+## 6. Check Activity Stream and Reports
 
 ![](https://user-images.githubusercontent.com/3228918/75633903-218cc480-5c1a-11ea-8f8a-51b1a11de1c7.png)
 ### User:
@@ -103,7 +103,7 @@ For reports, John wants to see reports about the post types, open topics and tag
 1. John may discover other content with the help of reports and also analyze the needs, experiences and complaints in the city.
 1. John successfully explores all the content ( posts, post types, comments, users, communities, cities) easily with the help of this page.
 
-## Register & Login
+## 7. Register & Login
 ![](https://user-images.githubusercontent.com/3228918/75634101-aa583000-5c1b-11ea-8c74-26153296b8a1.png)
 ![](https://user-images.githubusercontent.com/3228918/75634090-8eed2500-5c1b-11ea-8db4-26859391e053.png)
 ### User:
