@@ -75,3 +75,14 @@ John: user that registered to the website, joined to the “Pollution” communi
 ## Create Post Type
 
 <img width="500" alt="createPost" src="./scenario-images/post-type.png">
+
+### User:
+John: user that registered to the website, joined to the “Bird Watching” community
+### Scenario:
+1. John wants to create a new post type about bird species
+1. Steps:
+1. John clicks “Create post type” button on the community that he joined
+1. John fills title and description
+1. John add as many new fields as he wish choosing from the side bar
+1. John clicks create post type button
+1. John creates post type on Bird watching community successfully
