@@ -1,5 +1,23 @@
-# Scenarios and Mockups
-## 1. Experience the city & Create a new city
+# Scenarios and Mockup - Experience the City
+
+## Landing Page
+
+![Landing Page](https://user-images.githubusercontent.com/36535914/75633826-93184300-5c19-11ea-9bb8-9f191200bbfe.png)
+
+### User:
+John : Unregistered visitor 
+
+### Scenario:
+John opens the website and looks over what he can do or what he can learn without any sign-in or login operation
+
+### Steps:
+1. John takes a look at the cities created
+2. John takes a look at the highlighted items such as "En iyi kahveciler" or "Gece Hayatı" 
+3. John sees the trending posts and its comments at a glance
+4. John sees the most popular communities and users on the page
+
+
+## Create a new city
 
 <img width="500" alt="experienceCity" src="https://user-images.githubusercontent.com/55947787/75581020-ca4fee00-5a79-11ea-9081-75fd4188bef9.png">
 
