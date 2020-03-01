@@ -50,7 +50,7 @@ John : user that registered to the website and selected a city
 ### User:
 John : user that registered to the website, joined to the “Pollution” community
 ### Scenario:
-1. John wants to create a new post about water pollution in the “Pollution Community”. He wants to create generic post without any additional fields. 
+1. John wants to create a new post about water pollution in the “Pollution Community”. He wants to create generic post without any additional fields.
 1. Steps:
 1. John clicks “Create post” button on the community that he joined
 1. John fills title “Water pollution ”and description “Water is not clean ”fields
@@ -64,10 +64,14 @@ John : user that registered to the website, joined to the “Pollution” commun
 ### User:
 John: user that registered to the website, joined to the “Pollution” community
 ### Scenario:
-1. John wants to create a new post about water pollution in the “Pollution Community”. He wants to create detailed post without any additional fields. 
+1. John wants to create a new post about water pollution in the “Pollution Community”. He wants to create detailed post without any additional fields.
 1. Steps:
 1. John clicks “Create post” button on the community that he joined
 1. John fills title “Water pollution ”and description “Water is not clean ”fields
 1. John add as many new fields as he wish (Status, Datem Geolocation)
 1. John clicks create post button
 1. John creates post on Pollution community successfully
+
+## Create Post Type
+
+<img width="500" alt="createPost" src="./scenario-images/post-type.png">
