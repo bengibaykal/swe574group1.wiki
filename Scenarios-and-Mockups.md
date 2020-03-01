@@ -15,7 +15,8 @@ John opens the website and looks over what he can do or what he can learn withou
 2. John takes a look at the highlighted items such as "En iyi kahveciler" or "Gece Hayatı" 
 3. John sees the trending posts and its comments at a glance
 4. John sees the most popular communities and users on the page
-
+5. John visits all post, city or highlighted items by clicking related show all buttons
+6. John signs up or logins to webpage 
 
 ## Create a new city
 
