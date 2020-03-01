@@ -86,3 +86,33 @@ John: user that registered to the website, joined to the “Bird Watching” com
 1. John add as many new fields as he wish choosing from the side bar
 1. John clicks create post type button
 1. John creates post type on Bird watching community successfully
+
+## Check Activity Stream and Reports
+
+![](https://user-images.githubusercontent.com/3228918/75633903-218cc480-5c1a-11ea-8f8a-51b1a11de1c7.png)
+### User:
+John: user that registered to the website, joined Communities and subscribed Birdlovers and Bushours posts and also following some friends and Boğaziçi and Hisarüstü posts followed by him.
+For reports, John wants to see reports about the post types, open topics and tags.
+### Scenario:
+1. John wants to see detailed info about activities of his subscriptions and also general reports.
+1. Steps:
+1. John goes to the activity and report page.
+1. John checks the activity stream which includes all his subscription based notifications.
+1. John searches for a specific post type that he is subscribed and reach out all notifications ordered by date.
+1. John checks reports and see the general information about the site content like post types, open topics and tags. He can analyze the total number of contents, how many of them includes audio version of it and if he was subscribed or not.
+1. John may discover other content with the help of reports and also analyze the needs, experiences and complaints in the city.
+1. John successfully explores all the content ( posts, post types, comments, users, communities, cities) easily with the help of this page.
+
+## Register & Login
+![](https://user-images.githubusercontent.com/3228918/75634101-aa583000-5c1b-11ea-8c74-26153296b8a1.png)
+![](https://user-images.githubusercontent.com/3228918/75634090-8eed2500-5c1b-11ea-8db4-26859391e053.png)
+### User:
+John: user that have not logged in the website, just discovered it and wants to explore. Checks some of the cities and communities and when he tries to join a community/create a post/make a comment he redirected to the register page.
+### Scenario:
+1. John needs to be registered  with his info username,email and password and then logged in with his info email and password.
+1. Steps:
+1. John redirected to the register page.
+1. John fill the form with the relevant information username, email, password.
+1. John completes his profile creation and redirected to the login page.
+1. John enters the email and password info and logged in.
+1. John can now join communities, follow posts/post types/users, create posts/comments/communities/cities, receive notifications and analyze reports and also can add any related information about the posts as well as the audio versions of the posts.
