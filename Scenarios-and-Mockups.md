@@ -1,7 +1,9 @@
 # Scenarios and Mockups
-## 1. Experience the city
+## 1. Experience the city & Create a new city
 
 <img width="500" alt="experienceCity" src="https://user-images.githubusercontent.com/55947787/75581020-ca4fee00-5a79-11ea-9081-75fd4188bef9.png">
+
+<img width="500" alt="createCity" src="https://user-images.githubusercontent.com/55947787/75581009-c754fd80-5a79-11ea-8a5b-b3e8f6a29709.png">
 
 ### User:
 John : user that not registered to the website
@@ -23,18 +25,14 @@ John entered to the website first time, he wanted to create a new city and exper
 1. John redirected to “London” city page that he selected
 
 
-**Create City**
-
-<img width="500" alt="createCity" src="https://user-images.githubusercontent.com/55947787/75581009-c754fd80-5a79-11ea-8a5b-b3e8f6a29709.png">
-
-**Create Community**
+## Create Community
 
 <img width="500" alt="createCommunity" src="https://user-images.githubusercontent.com/55947787/75581013-c8862a80-5a79-11ea-9ec5-00f2f918b140.png">
 
-**Create Generic Post**
+## Create Generic Post
 
 <img width="500" alt="createGenericPost" src="https://user-images.githubusercontent.com/55947787/75581016-c91ec100-5a79-11ea-98f2-d7be9a0ecaf3.png">
 
-**Create Post**
+## Create Post
 
 <img width="500" alt="createPost" src="https://user-images.githubusercontent.com/55947787/75581018-c9b75780-5a79-11ea-98f8-9b9875c056d5.png">
