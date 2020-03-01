@@ -2,7 +2,7 @@
 
 ## Landing Page
 
-![Landing Page](https://user-images.githubusercontent.com/36535914/75633826-93184300-5c19-11ea-9bb8-9f191200bbfe.png)
+![Landing Page](https://user-images.githubusercontent.com/36535914/75634485-69621a80-5c1f-11ea-86ec-0e38b3386817.png)
 
 ### User:
 John : Unregistered visitor 
@@ -16,7 +16,7 @@ John opens the website and looks over what he can do or what he can learn withou
 3. John sees the trending posts and its comments at a glance
 4. John sees the most popular communities and users on the page
 5. John visits all post, city or highlighted items by clicking related show all buttons
-6. John signs up or logins to webpage 
+6. John searches the information that he wants
 
 ## Create a new city
 
