@@ -5,14 +5,14 @@
 ![Landing Page](https://user-images.githubusercontent.com/36535914/75634485-69621a80-5c1f-11ea-86ec-0e38b3386817.png)
 
 ### User:
-John : Unregistered visitor 
+John : Unregistered visitor
 
 ### Scenario:
 John opens the website and looks over what he can do or what he can learn without any sign-in or login operation
 
 ### Steps:
 1. John takes a look at the cities created
-2. John takes a look at the highlighted items such as "En iyi kahveciler" or "Gece Hayatı" 
+2. John takes a look at the highlighted items such as "En iyi kahveciler" or "Gece Hayatı"
 3. John sees the trending posts and its comments at a glance
 4. John sees the most popular communities and users on the page
 5. John visits all post, city or highlighted items by clicking related show all buttons
@@ -135,3 +135,24 @@ John: user that have not logged in the website, just discovered it and wants to 
 1. John completes his profile creation and redirected to the login page.
 1. John enters the email and password info and logged in.
 1. John can now join communities, follow posts/post types/users, create posts/comments/communities/cities, receive notifications and analyze reports and also can add any related information about the posts as well as the audio versions of the posts.
+
+## 8. Annotations
+<img width="500" alt="createPost" src="./scenario-images/Annotations.png">
+### User:
+John: user viewing a post in one of the communities that he/she joined earlier
+### Scenario:
+1. John clicks on the Annotation tab to view the annotations that are created for the post
+2. John views the annotations one by one
+3. John checks the external links for the annotations
+
+## 9. Create Annotation
+<img width="500" alt="create-annotation" src="./scenario-images/add-annotation.png">
+### User:
+John: user viewing a post in one of the communities that he/she joined earlier
+### Scenario:
+1. John clicks on the Annotation tab to view the annotations that are created for the post
+2. John wants to create an annotation
+2. John clicks on the new button
+4. John highlight the text that he/she want to annotate
+5. John fills the necessary fields to create the annotations
+6. Annotation is created and saved inside the Annotation block. Other users now can view the annotation that is created by John
