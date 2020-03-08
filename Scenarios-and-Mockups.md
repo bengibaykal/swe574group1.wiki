@@ -46,7 +46,7 @@ John entered to the website first time, he wanted to create a new city and exper
 
 ## 2. Create Community
 
-<img width="500" alt="createCommunity" src="https://user-images.githubusercontent.com/55947787/75581013-c8862a80-5a79-11ea-9ec5-00f2f918b140.png">
+<img width="500" alt="createCommunity" src="https://user-images.githubusercontent.com/3228918/76171951-e05c5d80-61a1-11ea-934d-378c935c22e9.png">
 
 ### User:
 John : user that registered to the website and selected a city
@@ -64,7 +64,7 @@ John : user that registered to the website and selected a city
 
 ## 3. Create Generic Post
 
-<img width="500" alt="createGenericPost" src="https://user-images.githubusercontent.com/55947787/75581016-c91ec100-5a79-11ea-98f2-d7be9a0ecaf3.png">
+<img width="500" alt="createGenericPost" src="https://user-images.githubusercontent.com/3228918/76171950-df2b3080-61a1-11ea-9067-65f7e69ce1ce.png">
 
 ### User:
 John : user that registered to the website, joined to the “Pollution” community
