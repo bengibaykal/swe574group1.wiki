@@ -1,7 +1,7 @@
 ## :octocat: Experiencing the City! :bridge_at_night:   
 ### SWE 574 Project - Group 1 Wiki Page   
 ![](https://user-images.githubusercontent.com/3228918/76172196-72fdfc00-61a4-11ea-8614-bf601f317eff.jpg)
-Know and explore more about our project:
+## Know and explore more about our project:
 
 ### 1. [Project Description](https://github.com/bengibaykal/swe574group1/wiki/1.-Project-Description)
 ### 2. [Project Requirements](https://github.com/bengibaykal/swe574group1/wiki/2.-Project-Requirements)
