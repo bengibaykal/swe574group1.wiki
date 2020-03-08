@@ -156,3 +156,17 @@ John: user viewing a post in one of the communities that he/she joined earlier
 4. John highlight the text that he/she want to annotate
 5. John fills the necessary fields to create the annotations
 6. Annotation is created and saved inside the Annotation block. Other users now can view the annotation that is created by John
+
+## 10. Community Page, Flagging post, Subscribing post
+
+<img width="655" alt="Community-page" src="https://user-images.githubusercontent.com/55947787/76169077-0116ba00-6186-11ea-901b-873445e90f53.png">
+
+### User:
+
+John: user who joined to the Pollution Community
+
+### Scenario:
+1. John enters to the Pollution community 
+1. John sees all posts of the community
+1. John subscribe a post
+1. John flag inappropriate comment to the post
