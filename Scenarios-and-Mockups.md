@@ -9,7 +9,7 @@
 ### User:
 John : user that not registered to the website
 ### Scenario:
-John entered to the website first time, he wanted to create a new city and experience the city. For creating or experiencing a city, John should be register and login to the website.
+John entered to the website first time, he wanted to create a new city and experience the city. For creating or a city, John should be register and login to the website.
 ### Steps:
 1. User open web page and experiencing a city window opened
 1. User decide creating a new city
