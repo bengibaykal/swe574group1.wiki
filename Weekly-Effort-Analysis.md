@@ -8,7 +8,7 @@
 * Requirement elicitation & Mockups
 
 ### 2. Week 2 Effort Analysis [Effort Details](https://github.com/bengibaykal/swe574group1/issues/11)   
-... hours [Week 2 Task List](https://github.com/bengibaykal/swe574group1/issues?utf8=%E2%9C%93&q=in%3Atitle+week+2)   
+19:30 hours [Week 2 Task List](https://github.com/bengibaykal/swe574group1/issues?utf8=%E2%9C%93&q=in%3Atitle+week+2)   
 * Requirement elicitation
 * Research : [REST Framework](https://github.com/bengibaykal/swe574group1/wiki/Research:-Django-Rest-Framework)
 * Research : [JSON LD](https://github.com/bengibaykal/swe574group1/wiki/Research-:-JSON-LD-vs-JSON-Schema)
