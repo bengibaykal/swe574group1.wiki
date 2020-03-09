@@ -38,16 +38,60 @@ John entered to the website first time, he wanted to create a new city and exper
 ### User:
 John : Unregistered visitor
 
-### Scenario:
-John opens the website and looks over what he can do or what he can learn without any sign-in or login operation
+### Scenario #1: 
+John entered to the website homepage first time and looks over what he can do or what he can learn without any sign-in or login process
 
-### Steps:
-1. John takes a look at the cities created
-2. John takes a look at the highlighted items such as "En iyi kahveciler" or "Gece Hayatı"
-3. John sees the trending posts and its comments at a glance
-4. John sees the most popular communities and users on the page
-5. John visits all post, city or highlighted items by clicking related show all buttons
-6. John searches the information that he wants
+### Scenario #1 - Pre-Conditions 
+1. John selected a city that he want to experience
+2. John has not logged in yet.
+
+### Scenario #1 - Steps:
+Note : To perform Scenario #1, no step is required since;
+1. John is able to see top posts, communitites, complaints and content producers at one glance
+2. John is able to latest posts and their comments at ease
+3. John is able to search content by clicking search button on the homepage.
+4. John is able to see all communities, post types and posts by clicking **All Content** button.
+5. John is able to create content by clicking **Create** button
+
+### Scenario #2: 
+John entered to homepage and wanted to see all contents of site
+
+### Scenario #2 - Pre-Conditions 
+1. John selected a city that he want to experience
+2. John has not logged in yet.
+
+### Scenario #2 - Steps:
+1. John opens the homepage
+2. John clicks the All Content button 
+3. John is redirected to the page that allow him to see all site content.
+
+### Scenario #3: 
+John entered to homepage and wanted to create content (community, post type or post)
+
+### Scenario #3 - Pre-Conditions 
+1. John selected a city that he want to experience
+2. John has not logged in yet.
+
+### Scenario #3 - Steps:
+1. John opens the homepage
+2. John clicks the **Create** button 
+3. Content options are listed to John (Community, Post Type, Post)
+4. John selects one of the content type that he wanted to create
+5. John is redirected to sign-up or login page.
+
+### Scenario #4: 
+John entered to homepage and wanted to create content (community, post type or post)
+
+### Scenario #4 - Pre-Conditions 
+1. John selected a city that he want to experience
+2. John has logged in.
+
+### Scenario #4 - Steps:
+1. John opens the homepage
+2. John clicks the **Create** button 
+3. Content options are listed to John (Community, Post Type, Post)
+4. John selects one of the content type that he wanted to create
+5. John is redirected related creation pages such as Community Create 
 
 ## 2. Create Community
 
