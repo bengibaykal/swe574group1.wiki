@@ -2,7 +2,11 @@
 
 ## Landing Page
 
-![Landing Page](https://user-images.githubusercontent.com/36535914/75634485-69621a80-5c1f-11ea-86ec-0e38b3386817.png)
+<img width="500" alt="CreateContent" src="https://user-images.githubusercontent.com/36535914/76207906-b6da1b00-620f-11ea-8cbd-71b361439fde.png">
+
+<img width="500" alt="UnregisteredUser" src="https://user-images.githubusercontent.com/36535914/76207972-da9d6100-620f-11ea-9814-49d233754ed9.png">
+
+<img width="500" alt="RegisteredUser" src="https://user-images.githubusercontent.com/36535914/76208014-edb03100-620f-11ea-850a-dbb59acd0d80.png">
 
 ### User:
 John : Unregistered visitor
