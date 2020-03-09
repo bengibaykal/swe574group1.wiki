@@ -27,13 +27,13 @@ John entered to the website first time, he wanted to create a new city and exper
 
 ## Homepage
 ### Unregistered User's View to Homepage
-<img width="500" alt="UnregisteredUser" src="https://user-images.githubusercontent.com/36535914/76207972-da9d6100-620f-11ea-9814-49d233754ed9.png">
+<img width="500" alt="UnregisteredUser" src="https://user-images.githubusercontent.com/36535914/76233002-8fe40f00-6238-11ea-85a2-2bf982d23c43.png">
 
 ### Registered User's View to Homepage
-<img width="500" alt="RegisteredUser" src="https://user-images.githubusercontent.com/36535914/76208014-edb03100-620f-11ea-850a-dbb59acd0d80.png">
+<img width="500" alt="RegisteredUser" src="https://user-images.githubusercontent.com/36535914/76233153-d0438d00-6238-11ea-8c8a-259c1790380b.png">
 
 ### Homepage Create Button 
-<img width="500" alt="CreateContent" src="https://user-images.githubusercontent.com/36535914/76207906-b6da1b00-620f-11ea-8cbd-71b361439fde.png">
+<img width="500" alt="CreateContent" src="https://user-images.githubusercontent.com/36535914/76233061-ad18dd80-6238-11ea-9c81-592a44568ded.png">
 
 ### User:
 John : Unregistered visitor
