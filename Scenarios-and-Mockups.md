@@ -1,27 +1,5 @@
 # Scenarios and Mockup - Experience the City
 
-## Landing Page
-
-<img width="500" alt="CreateContent" src="https://user-images.githubusercontent.com/36535914/76207906-b6da1b00-620f-11ea-8cbd-71b361439fde.png">
-
-<img width="500" alt="UnregisteredUser" src="https://user-images.githubusercontent.com/36535914/76207972-da9d6100-620f-11ea-9814-49d233754ed9.png">
-
-<img width="500" alt="RegisteredUser" src="https://user-images.githubusercontent.com/36535914/76208014-edb03100-620f-11ea-850a-dbb59acd0d80.png">
-
-### User:
-John : Unregistered visitor
-
-### Scenario:
-John opens the website and looks over what he can do or what he can learn without any sign-in or login operation
-
-### Steps:
-1. John takes a look at the cities created
-2. John takes a look at the highlighted items such as "En iyi kahveciler" or "Gece Hayatı"
-3. John sees the trending posts and its comments at a glance
-4. John sees the most popular communities and users on the page
-5. John visits all post, city or highlighted items by clicking related show all buttons
-6. John searches the information that he wants
-
 ## Create a new city
 
 <img width="500" alt="experienceCity" src="https://user-images.githubusercontent.com/55947787/75581020-ca4fee00-5a79-11ea-9081-75fd4188bef9.png">
@@ -47,6 +25,29 @@ John entered to the website first time, he wanted to create a new city and exper
 1. John selects a city “London”
 1. John redirected to “London” city page that he selected
 
+## Homepage
+### Unregistered User's View to Homepage
+<img width="500" alt="UnregisteredUser" src="https://user-images.githubusercontent.com/36535914/76207972-da9d6100-620f-11ea-9814-49d233754ed9.png">
+
+### Registered User's View to Homepage
+<img width="500" alt="RegisteredUser" src="https://user-images.githubusercontent.com/36535914/76208014-edb03100-620f-11ea-850a-dbb59acd0d80.png">
+
+### Homepage Create Button 
+<img width="500" alt="CreateContent" src="https://user-images.githubusercontent.com/36535914/76207906-b6da1b00-620f-11ea-8cbd-71b361439fde.png">
+
+### User:
+John : Unregistered visitor
+
+### Scenario:
+John opens the website and looks over what he can do or what he can learn without any sign-in or login operation
+
+### Steps:
+1. John takes a look at the cities created
+2. John takes a look at the highlighted items such as "En iyi kahveciler" or "Gece Hayatı"
+3. John sees the trending posts and its comments at a glance
+4. John sees the most popular communities and users on the page
+5. John visits all post, city or highlighted items by clicking related show all buttons
+6. John searches the information that he wants
 
 ## 2. Create Community
 
