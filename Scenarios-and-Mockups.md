@@ -79,6 +79,9 @@ John entered to homepage and wanted to create content (community, post type or p
 4. John selects one of the content type that he wanted to create
 5. John is redirected to sign-up or login page.
 
+### User:
+John : Registered user
+
 ### Scenario #4: 
 John entered to homepage and wanted to create content (community, post type or post)
 
