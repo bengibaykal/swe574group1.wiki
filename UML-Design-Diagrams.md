@@ -9,3 +9,9 @@
 
 ### 3. Create New Post
 <img width="606" alt="CreateNewPost" src="https://user-images.githubusercontent.com/55947787/76993196-83a93180-695d-11ea-9ada-4f997ece6487.png">
+
+### 4. Create Annotation / List Annotations
+<img width="606" alt="CreateNewPost" src="uml/swe574-sequence-diagram.png">
+
+### 5. Create Comment / List Comments
+<img width="606" alt="CreateNewPost" src="uml/swe574-comment-diagram.png">
