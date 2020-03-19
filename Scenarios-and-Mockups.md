@@ -189,9 +189,12 @@ John: user that have not logged in the website, just discovered it and wants to 
 1. John can now join communities, follow posts/post types/users, create posts/comments/communities/cities, receive notifications and analyze reports and also can add any related information about the posts as well as the audio versions of the posts.
 
 ## 8. Annotations
+
 <img width="500" alt="createPost" src="./scenario-images/Annotations.png">
+
 ### User:
 John: user viewing a post in one of the communities that he/she joined earlier
+
 ### Scenario:
 1. John clicks on the Annotation tab to view the annotations that are created for the post
 2. John views the annotations one by one
