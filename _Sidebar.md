@@ -1,7 +1,8 @@
 1. :alien: [Project Description](https://github.com/bengibaykal/swe574group1/wiki/1.-Project-Description)
-2. :white_check_mark: [Project Requirements](https://github.com/bengibaykal/swe574group1/wiki/2.-Project-Requirements)  
-  2.1. [Customer Feedback](https://github.com/bengibaykal/swe574group1/wiki/Customer-Feedback)  
-  2.2. [Scenarios & Mockups](https://github.com/bengibaykal/swe574group1/wiki/Scenarios-and-Mockups) 
+2.1. :white_check_mark: [Project Requirements](https://github.com/bengibaykal/swe574group1/wiki/2.-Project-Requirements)  
+  2.2. [Customer Feedback](https://github.com/bengibaykal/swe574group1/wiki/Customer-Feedback)  
+  2.3. [Scenarios & Mockups](https://github.com/bengibaykal/swe574group1/wiki/Scenarios-and-Mockups) 
+ 2.4. UML Diagrams
 3. :pencil2: [Project Management](https://github.com/bengibaykal/swe574group1/wiki/3.-Project-Management)    
   3.1. [Meetings](https://github.com/bengibaykal/swe574group1/wiki/Meetings)  
   3.2. [Weekly Effort Analysis](https://github.com/bengibaykal/swe574group1/wiki/Weekly-Effort-Analysis) 
