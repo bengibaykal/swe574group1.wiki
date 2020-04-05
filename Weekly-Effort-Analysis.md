@@ -16,7 +16,7 @@ Realized : 6:30 hours [Week 3 Task List]
 
 Estimation: 6 
 * Requirements version-2
-* Mockup preparation
+* Mockup preparation : Usecases with scenarios
 
 ### 2. Week 2 Effort Analysis [Effort Details](https://github.com/bengibaykal/swe574group1/issues/11)   
 Realized : 19:30 hours [Week 2 Task List](https://github.com/bengibaykal/swe574group1/issues?utf8=%E2%9C%93&q=in%3Atitle+week+2)   
