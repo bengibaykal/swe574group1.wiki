@@ -1,4 +1,4 @@
-### 5. Week Effort Analysis [Effort Details](https://github.com/bengibaykal/swe574group1/issues/28)
+### 5. Week 5 Effort Analysis [Effort Details](https://github.com/bengibaykal/swe574group1/issues/28)
 Realized : 08:30 hours
 
 Estimated : 11:30 hours
