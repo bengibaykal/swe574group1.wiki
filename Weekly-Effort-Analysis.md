@@ -1,11 +1,8 @@
-### 5. Week Effort Analysis 
-Realized : 
+### 5. Week Effort Analysis [Effort Details](https://github.com/bengibaykal/swe574group1/issues/28)
+Realized : 08:30 hours
 
-Estimated : 4 hours
+Estimated : 11:30 hours
 * Class & UML Diagrams
-
-
-* UML Diagrams
 
 ### 4. Week 4 Effort Analysis [Effort Details](https://github.com/bengibaykal/swe574group1/issues/24)     
 Realized : 04:30 hours [Week 4 Task List]
