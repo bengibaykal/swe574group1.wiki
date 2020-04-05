@@ -3,8 +3,9 @@
   2.2. [Customer Feedback](https://github.com/bengibaykal/swe574group1/wiki/Customer-Feedback)  
   2.3. [Scenarios & Mockups](https://github.com/bengibaykal/swe574group1/wiki/Scenarios-and-Mockups)      
  2.4. ⭐️[UML Diagrams](https://github.com/bengibaykal/swe574group1/wiki/6.-Project-UML-Diagrams)
-3. :pencil2: [Project Management](https://github.com/bengibaykal/swe574group1/wiki/3.-Project-Management)    
+3. :pencil2:  Project Management   
   3.1. [Meetings](https://github.com/bengibaykal/swe574group1/wiki/Meetings)  
+  3.2. [Meeting Notes](https://github.com/bengibaykal/swe574group1/wiki/3.-Project-Management)
   3.2. [Weekly Effort Analysis](https://github.com/bengibaykal/swe574group1/wiki/Weekly-Effort-Analysis) 
 4. :mag_right: [Research](https://github.com/bengibaykal/swe574group1/wiki/4.-Research)   
   4.1. [W3C Activity Stream](https://github.com/bengibaykal/swe574group1/wiki/Research:-Activity-Stream)  
