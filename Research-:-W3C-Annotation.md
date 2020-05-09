@@ -49,3 +49,16 @@ EXAMPLE 2: External Web Resources
 ## 2. Implementation with Django Rest Framework
 
 * Annotations Tutorial  [Per-paragraph commenting app](https://piratelearner.com/en/C/course/computer-science/django/annotations-tutorial-doing-it-with-django-rest-framework/22/)
+
+
+## 3. Current State of Applications of Web Annotations
+* What annotation tools or services are currently available?
+Among the more widely used services are Diigo, Mendeley, DocumentCloud, RapGenius, Good Reader and Notable PDF. A curated list of ten annotation tools from April 2017 includes zipBoard, UserSnap, PageProofer, JIRA Capture, BugHerd, Scrible, Hypothesis, Diigo, TrackDuck and Twiddla.    
+The list of efforts of [Hypothesis](https://docs.google.com/spreadsheets/d/1f86L7vgHUW9wSLNNSunhjmtxtg6KlCOVpHGKbqUzW-Y/edit#gid=0)    
+Mosaic browser that was released in 1993 had support for annotations. Third Voice was an annotation service during 1999-2001. Predating this, there have been other open-source annotation apps: CritSuite, JotBot, ComMentor and Xanadu. Angel-funded Fleck existed during 2006-2008. At the 2013 I Annotate Conference, many new services were presented: Domeo, Maphub, Pelagios, Authorea, dotdotdot, Hypothes.is.    
+
+
+
+
+
+
