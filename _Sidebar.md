@@ -5,8 +5,9 @@
  2.4. ⭐️[UML Diagrams](https://github.com/bengibaykal/swe574group1/wiki/6.-Project-UML-Diagrams)
 3. :pencil2:  Project Management   
   3.1. [Meetings](https://github.com/bengibaykal/swe574group1/wiki/Meetings)  
-  3.2. [Meeting Notes](https://github.com/bengibaykal/swe574group1/wiki/3.-Project-Management)
-  3.2. [Weekly Effort Analysis](https://github.com/bengibaykal/swe574group1/wiki/Weekly-Effort-Analysis) 
+  3.2. [Meeting Notes](https://github.com/bengibaykal/swe574group1/wiki/3.-Project-Management)      
+  3.2. [Weekly Effort Analysis](https://github.com/bengibaykal/swe574group1/wiki/Weekly-Effort-Analysis)       
+  3.3. [Project Plan & Milestones & Resources](https://github.com/bengibaykal/swe574group1/wiki/Project-Planning)     
 4. :mag_right: [Research](https://github.com/bengibaykal/swe574group1/wiki/4.-Research)   
   4.1. [W3C Activity Stream](https://github.com/bengibaykal/swe574group1/wiki/Research:-Activity-Stream)  
   4.2. [W3C Annotation](https://github.com/bengibaykal/swe574group1/wiki/Research-:-W3C-Annotation)   
