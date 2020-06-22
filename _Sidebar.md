@@ -16,3 +16,4 @@
 5. :hammer: [Installation](https://github.com/bengibaykal/swe574group1/wiki/5.-Installation)
 6. :rainbow: [Project Use Cases](https://github.com/bengibaykal/swe574group1/wiki/6.-Project-Use-Cases) 
 7. :sunglasses: [Project Team](https://github.com/bengibaykal/swe574group1/wiki/7.-Project-Team)
+8. [DB DUMP](https://github.com/bengibaykal/swe574group1/wiki/DB-dump)
